@@ -12,7 +12,7 @@ A memory that is not allowed for retrieval never reaches the ranker. A very rele
 
 ## Supersession is conditional on eligibility
 
-A newer record only hides an older one when the newer record itself is eligible at the requested time. Otherwise future knowledge would rewrite the past.
+A superseding record only hides its referenced IDs when that record itself is eligible at the requested time. Otherwise future knowledge would rewrite the past. The caller supplies those links; this module does not check whether the linked records are older or whether the graph is acyclic.
 
 ## Abstention is normal
 
