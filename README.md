@@ -1,46 +1,13 @@
 # Temporal Memory Core
 
-The office moved on **February 1**. The assistant learned the new address on **February 10**. What should it have told you on **February 5**?
+The office moved on **February 1**. Your assistant heard about it on **February 10**. Ask what it knew on **February 5**. If it says “Riverside,” ask it for next week’s lottery numbers.
 
-This Python library retrieves facts using two dates. One says when a fact was true. The other says when the assistant could have known it.
+This Python library gives a fact two dates. One tracks when it was true. The other tracks when the assistant learned it.
 
-## Run the two-clock example
+<a name="run-the-two-clock-example"></a>
 
-With Git and Python 3.10 or newer, run these in a terminal. The example uses only the standard library.
+**[See the two answers](docs/two-clocks.svg)** · [Run the address example](RUN.md#run-the-two-clock-example)
 
-```sh
-git clone https://github.com/Niyam-Paneru/temporal-memory-core.git
-cd temporal-memory-core/src
-python -m temporal_memory.demo
-```
+![Two lookups for February 5. With knowledge from February 5 there is no match. With knowledge from February 20 the answer is the Riverside building.](docs/two-clocks.svg)
 
-![The same question about February 5 returns no match using what was known then, and the Riverside address using what was known by February 20.](docs/two-clocks.svg)
-
-The first lookup returns `no match`. Advance only the knowledge date to February 20 and the [same example](src/temporal_memory/demo.py) returns `office address: riverside building`. Getting it right with next week’s information would make for a very suspicious historian.
-
-## Which memories qualify?
-
-The library filters on permitted use, active status, validity and knowledge dates before it ranks candidates. An eligible correction can supersede an older record. Ranking counts shared word tokens, breaks ties by ID and returns an empty list for zero overlap.
-
-Supply timezone-aware query dates, unique record IDs, permissions and correction links. The app owns identity and storage. [Exact date boundaries](docs/eligibility-table.md) · [Filter code](src/temporal_memory/filters.py) · [Ranking](src/temporal_memory/ranking.py) · [Verification](docs/verification.md)
-
-<details>
-<summary>Set up a development environment and run the tests</summary>
-
-From the repository root, run `python -m venv .venv`.
-
-**Windows PowerShell**
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -e .
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-```
-
-**macOS or Linux**
-
-```sh
-.venv/bin/python -m pip install -e .
-.venv/bin/python -m unittest discover -s tests
-```
-
-</details>
+[How date boundaries and corrections work](docs/eligibility-table.md)
