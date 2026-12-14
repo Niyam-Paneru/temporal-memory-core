@@ -42,3 +42,18 @@ From the repository root, run `python -m venv .venv`.
 ```
 
 </details>
+
+## Search in Nepali
+
+From the `src` directory, start Python and paste this example.
+
+```python
+from datetime import datetime, timezone
+from temporal_memory import Memory, retrieve
+
+day = datetime(2026, 2, 5, tzinfo=timezone.utc)
+rows = [Memory("country", "नेपाल", "2026-02-01T00:00:00Z")]
+print([row.id for row in retrieve("नेपाल", rows, at=day, known_at=day)])
+```
+
+Expected output is `['country']`. The tokenizer applies Unicode NFKC normalization and case folding. It keeps combining marks attached to letters and numbers. It splits on delimiters and does not perform language-specific segmentation for text such as Chinese or Thai.

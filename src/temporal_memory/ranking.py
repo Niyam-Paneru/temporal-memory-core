@@ -1,15 +1,29 @@
 from __future__ import annotations
 
+import unicodedata
 from collections.abc import Iterable
 from datetime import datetime
-import re
 
 from .filters import active_memories
 from .models import Memory
 
 
 def tokens(text: str) -> set[str]:
-    return set(re.findall(r"[a-z0-9]+", text.lower()))
+    words: set[str] = set()
+    current: list[str] = []
+
+    # Unicode combining marks are part of words, including in Devanagari.
+    for character in unicodedata.normalize("NFKC", text).casefold():
+        kind = unicodedata.category(character)[0]
+        if kind in {"L", "N"} or (kind == "M" and current):
+            current.append(character)
+        elif current:
+            words.add("".join(current))
+            current.clear()
+
+    if current:
+        words.add("".join(current))
+    return words
 
 
 def lexical_score(query: str, memory: Memory) -> int:
@@ -35,8 +49,9 @@ def retrieve(
         required_use=required_use,
     )
 
+    query_words = tokens(query)
     scored = [
-        (lexical_score(query, memory), memory.id, memory)
+        (len(query_words & tokens(memory.text)), memory.id, memory)
         for memory in rows
     ]
     scored = [row for row in scored if row[0] > 0]

@@ -1,6 +1,6 @@
 # Verification
 
-Run from the repository root with Python 3.10+, after the [README setup](../README.md#run-the-two-clock-example).
+Run from the repository root with Python 3.10+, after the [local setup](../RUN.md#run-the-two-clock-example).
 
 **Windows PowerShell:**
 
@@ -23,3 +23,7 @@ The behavior suite checks the two-clock model, use permissions, lifecycle filter
 The runnable demo keeps the valid date fixed at February 5 while changing the knowledge cutoff from February 5 to February 20. It then demonstrates a disallowed use and a query with no lexical overlap. All dates and memory text are synthetic fixtures; no model, persistent store, or personal data is involved.
 
 [CircleCI](../.circleci/config.yml) compiles `src/`, runs the behavior suite and demo, and verifies that the public documentation and provenance files are present.
+
+The [timestamp tests](../tests/test_invalid_time_records.py) reject malformed stored dates one record at a time. A bad end date cannot extend a fact forever. A naive query clock raises `ValueError` even on an empty collection.
+
+The [correction tests](../tests/test_supersession_regression.py) cover ties, self-references and backdating. The [Unicode tests](../tests/test_unicode_retrieval.py) cover Devanagari, combining marks and equivalent spellings.
