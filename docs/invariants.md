@@ -11,3 +11,8 @@
 Similarity is the last question, not the first.
 
 The caller must supply unique IDs and valid supersession links. The filter compares knowledge times for the supplied links. It does not validate the whole graph.
+
+
+A snapshot fixes these rules to one explicit pair of aware query clocks and
+one required use. It applies all eligibility and correction rules before
+indexing any records. The caller must rebuild it after corpus or scope changes.

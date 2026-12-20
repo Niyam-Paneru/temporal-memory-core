@@ -21,3 +21,27 @@ This Python library gives a fact two dates. One tracks when it was true. The oth
 | A query for `नेपाल` | Compare the whole word, including its vowel marks. |
 
 [Try the Unicode example](RUN.md#search-in-nepali) · [Check the date rules](docs/invariants.md)
+
+
+## Repeated searches over the same point in time
+
+Use `MemorySnapshot` when several questions share one corpus,
+valid-time cutoff, knowledge-time cutoff and permitted use. It resolves
+corrections and filters eligible records once, then indexes their words.
+
+```python
+from datetime import datetime, timezone
+from temporal_memory import Memory, MemorySnapshot
+
+day = datetime(2026, 2, 5, tzinfo=timezone.utc)
+rows = [Memory("office", "office address riverside", "2026-02-01T00:00:00Z")]
+snapshot = MemorySnapshot(rows, at=day, known_at=day)
+print([row.id for row in snapshot.retrieve("office address")])
+# ['office']
+```
+
+Rebuild the snapshot if the records, clocks or permitted use change.
+For one-off queries or changing cutoffs, use the original `retrieve` function.
+The index stays in memory; it does not persist facts or perform semantic search.
+
+[Install and run](RUN.md) · [Benchmark](docs/benchmark.md) · [Contribute](CONTRIBUTING.md)

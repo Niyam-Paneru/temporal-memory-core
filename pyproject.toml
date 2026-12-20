@@ -1,16 +1,25 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "temporal-memory-core"
-version = "0.1.0"
+version = "0.2.0"
 description = "Temporal memory eligibility with knowledge time, valid time, use permissions, supersession, and abstention."
 readme = "README.md"
 authors = [{ name = "Niyam Paneru" }]
 requires-python = ">=3.10"
-license = { text = "MIT" }
-keywords = ["ai-memory","temporal-data","retrieval","provenance","personal-ai"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ai-memory", "temporal-data", "retrieval", "provenance", "personal-ai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -18,3 +27,4 @@ where = ["src"]
 [project.urls]
 Homepage = "https://github.com/Niyam-Paneru/temporal-memory-core"
 Source = "https://github.com/Niyam-Paneru/temporal-memory-core"
+Issues = "https://github.com/Niyam-Paneru/temporal-memory-core/issues"

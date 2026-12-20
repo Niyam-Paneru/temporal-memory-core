@@ -57,3 +57,22 @@ print([row.id for row in retrieve("नेपाल", rows, at=day, known_at=day)
 ```
 
 Expected output is `['country']`. The tokenizer applies Unicode NFKC normalization and case folding. It keeps combining marks attached to letters and numbers. It splits on delimiters and does not perform language-specific segmentation for text such as Chinese or Thai.
+
+
+## Install as a library
+
+From the repository root in your virtual environment:
+
+```sh
+python -m pip install .
+python -m temporal_memory.demo
+```
+
+No model, GPU or third-party runtime package is needed. This installs the
+checked-out version, not a published PyPI release.
+
+## Compare repeated searches
+
+Once installed, run the synthetic [snapshot benchmark](docs/benchmark.md).
+The same tests used by direct retrieval also serve as the comparison baseline
+for the new index.
