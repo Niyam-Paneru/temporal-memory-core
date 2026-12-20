@@ -1,0 +1,4 @@
+include CHANGELOG.md CONTRIBUTING.md LICENSE PROVENANCE.md RUN.md SECURITY.md
+recursive-include docs *.md *.svg
+recursive-include tests *.py
+recursive-include benchmarks *.py

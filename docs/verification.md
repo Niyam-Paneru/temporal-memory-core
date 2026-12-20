@@ -27,3 +27,9 @@ The runnable demo keeps the valid date fixed at February 5 while changing the kn
 The [timestamp tests](../tests/test_invalid_time_records.py) reject malformed stored dates one record at a time. A bad end date cannot extend a fact forever. A naive query clock raises `ValueError` even on an empty collection.
 
 The [correction tests](../tests/test_supersession_regression.py) cover ties, self-references and backdating. The [Unicode tests](../tests/test_unicode_retrieval.py) cover Devanagari, combining marks and equivalent spellings.
+
+
+The snapshot tests compare its complete ordered outputs with direct retrieval
+on seeded corpora, including timestamps, correction links and language
+variants. The fixed-scope [benchmark](benchmark.md) compares result equality
+before printing timings. Run it separately from routine CI.
