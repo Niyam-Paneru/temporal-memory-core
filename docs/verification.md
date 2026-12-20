@@ -33,3 +33,8 @@ The snapshot tests compare its complete ordered outputs with direct retrieval
 on seeded corpora, including timestamps, correction links and language
 variants. The fixed-scope [benchmark](benchmark.md) compares result equality
 before printing timings. Run it separately from routine CI.
+
+The installed-package GitHub Actions matrix checks Linux with Python 3.10–3.13
+and Windows with Python 3.12. It builds a wheel, installs it, verifies the import
+comes from the installed package, and runs the suite and walkthrough. The
+benchmark is intentionally not a pass/fail timing gate.
