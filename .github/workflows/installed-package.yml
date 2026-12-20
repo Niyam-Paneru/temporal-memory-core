@@ -1,0 +1,41 @@
+name: Installed package
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wheel:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        include:
+          - os: windows-latest
+            python: "3.12"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build wheel
+        run: python -m pip wheel --no-deps --wheel-dir dist .
+      - name: Install built wheel
+        run: python -c "import pathlib, subprocess, sys; subprocess.check_call([sys.executable, '-m', 'pip', 'install', '--no-deps', str(next(pathlib.Path('dist').glob('*.whl')))])"
+      - name: Verify package import and installed metadata
+        run: python -c "from importlib.metadata import version; from pathlib import Path; import temporal_memory; assert 'site-packages' in str(Path(temporal_memory.__file__).resolve()); print(version('temporal-memory-core'), temporal_memory.__file__)"
+      - name: Run installed-package tests
+        run: python -m unittest discover -s tests
+      - name: Run walkthrough
+        run: python -m temporal_memory.demo
