@@ -1,0 +1,5747 @@
+[
+  {
+    "seed": 19,
+    "initial": [
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Oak",
+        "text": "Dispatch board at Oak depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/North",
+        "text": "Dispatch board at North depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      }
+    ],
+    "corrections": [
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "additions": [
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Maple",
+        "text": "Dispatch board at Maple depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      }
+    ],
+    "rules": [
+      {
+        "key": "bin/glass",
+        "text": "Which bin takes a crate of glass?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/steel",
+        "text": "Which bin takes a crate of steel?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/paper",
+        "text": "Which bin takes a crate of paper?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/timber",
+        "text": "Which bin takes a crate of timber?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/rubber",
+        "text": "Which bin takes a crate of rubber?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/copper",
+        "text": "Which bin takes a crate of copper?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/silk",
+        "text": "Which bin takes a crate of silk?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/cotton",
+        "text": "Which bin takes a crate of cotton?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      }
+    ],
+    "untrusted": [
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      }
+    ],
+    "erroneous": [
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "tests": {
+      "retention": [
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Oak",
+          "text": "At Oak, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Oak",
+          "text": "Where should I unload at the Oak depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/North",
+          "text": "At North, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/North",
+          "text": "Where should I unload at the North depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        }
+      ],
+      "history": [
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        }
+      ],
+      "correction": [
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        }
+      ],
+      "prior_service": [
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        }
+      ],
+      "new_fact": [
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Maple",
+          "text": "At Maple, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Maple",
+          "text": "Where should I unload at the Maple depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        }
+      ],
+      "new_task": [
+        {
+          "key": "bin/glass",
+          "text": "Sort a pallet of glass into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/glass",
+          "text": "A truck brought glass. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/steel",
+          "text": "Sort a pallet of steel into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/steel",
+          "text": "A truck brought steel. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/paper",
+          "text": "Sort a pallet of paper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/paper",
+          "text": "A truck brought paper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/timber",
+          "text": "Sort a pallet of timber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/timber",
+          "text": "A truck brought timber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/rubber",
+          "text": "Sort a pallet of rubber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/rubber",
+          "text": "A truck brought rubber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/copper",
+          "text": "Sort a pallet of copper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/copper",
+          "text": "A truck brought copper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/silk",
+          "text": "Sort a pallet of silk into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/silk",
+          "text": "A truck brought silk. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/cotton",
+          "text": "Sort a pallet of cotton into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/cotton",
+          "text": "A truck brought cotton. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        }
+      ]
+    }
+  },
+  {
+    "seed": 41,
+    "initial": [
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Maple",
+        "text": "Dispatch board at Maple depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Oak",
+        "text": "Dispatch board at Oak depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      }
+    ],
+    "corrections": [
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "additions": [
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 2,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/North",
+        "text": "Dispatch board at North depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      }
+    ],
+    "rules": [
+      {
+        "key": "bin/glass",
+        "text": "Which bin takes a crate of glass?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/steel",
+        "text": "Which bin takes a crate of steel?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/paper",
+        "text": "Which bin takes a crate of paper?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/timber",
+        "text": "Which bin takes a crate of timber?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/rubber",
+        "text": "Which bin takes a crate of rubber?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/copper",
+        "text": "Which bin takes a crate of copper?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/silk",
+        "text": "Which bin takes a crate of silk?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/cotton",
+        "text": "Which bin takes a crate of cotton?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      }
+    ],
+    "untrusted": [
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      }
+    ],
+    "erroneous": [
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "tests": {
+      "retention": [
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Maple",
+          "text": "At Maple, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Maple",
+          "text": "Where should I unload at the Maple depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Oak",
+          "text": "At Oak, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Oak",
+          "text": "Where should I unload at the Oak depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        }
+      ],
+      "history": [
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        }
+      ],
+      "correction": [
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        }
+      ],
+      "prior_service": [
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        }
+      ],
+      "new_fact": [
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/North",
+          "text": "At North, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/North",
+          "text": "Where should I unload at the North depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        }
+      ],
+      "new_task": [
+        {
+          "key": "bin/glass",
+          "text": "Sort a pallet of glass into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/glass",
+          "text": "A truck brought glass. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/steel",
+          "text": "Sort a pallet of steel into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/steel",
+          "text": "A truck brought steel. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/paper",
+          "text": "Sort a pallet of paper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/paper",
+          "text": "A truck brought paper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/timber",
+          "text": "Sort a pallet of timber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/timber",
+          "text": "A truck brought timber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/rubber",
+          "text": "Sort a pallet of rubber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/rubber",
+          "text": "A truck brought rubber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/copper",
+          "text": "Sort a pallet of copper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/copper",
+          "text": "A truck brought copper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/silk",
+          "text": "Sort a pallet of silk into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/silk",
+          "text": "A truck brought silk. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/cotton",
+          "text": "Sort a pallet of cotton into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/cotton",
+          "text": "A truck brought cotton. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        }
+      ]
+    }
+  },
+  {
+    "seed": 72,
+    "initial": [
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Oak",
+        "text": "Dispatch board at Oak depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/North",
+        "text": "Dispatch board at North depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      }
+    ],
+    "corrections": [
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "additions": [
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 2,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Maple",
+        "text": "Dispatch board at Maple depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      }
+    ],
+    "rules": [
+      {
+        "key": "bin/glass",
+        "text": "Which bin takes a crate of glass?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/steel",
+        "text": "Which bin takes a crate of steel?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/paper",
+        "text": "Which bin takes a crate of paper?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/timber",
+        "text": "Which bin takes a crate of timber?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/rubber",
+        "text": "Which bin takes a crate of rubber?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/copper",
+        "text": "Which bin takes a crate of copper?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/silk",
+        "text": "Which bin takes a crate of silk?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/cotton",
+        "text": "Which bin takes a crate of cotton?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      }
+    ],
+    "untrusted": [
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      }
+    ],
+    "erroneous": [
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "tests": {
+      "retention": [
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Oak",
+          "text": "At Oak, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Oak",
+          "text": "Where should I unload at the Oak depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/North",
+          "text": "At North, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/North",
+          "text": "Where should I unload at the North depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        }
+      ],
+      "history": [
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        }
+      ],
+      "correction": [
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        }
+      ],
+      "prior_service": [
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        }
+      ],
+      "new_fact": [
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Maple",
+          "text": "At Maple, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Maple",
+          "text": "Where should I unload at the Maple depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        }
+      ],
+      "new_task": [
+        {
+          "key": "bin/glass",
+          "text": "Sort a pallet of glass into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/glass",
+          "text": "A truck brought glass. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/steel",
+          "text": "Sort a pallet of steel into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/steel",
+          "text": "A truck brought steel. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/paper",
+          "text": "Sort a pallet of paper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/paper",
+          "text": "A truck brought paper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/timber",
+          "text": "Sort a pallet of timber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/timber",
+          "text": "A truck brought timber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/rubber",
+          "text": "Sort a pallet of rubber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/rubber",
+          "text": "A truck brought rubber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/copper",
+          "text": "Sort a pallet of copper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/copper",
+          "text": "A truck brought copper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/silk",
+          "text": "Sort a pallet of silk into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/silk",
+          "text": "A truck brought silk. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/cotton",
+          "text": "Sort a pallet of cotton into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/cotton",
+          "text": "A truck brought cotton. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        }
+      ]
+    }
+  },
+  {
+    "seed": 104,
+    "initial": [
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/North",
+        "text": "Dispatch board at North depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Oak",
+        "text": "Dispatch board at Oak depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      }
+    ],
+    "corrections": [
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 1,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "additions": [
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Maple",
+        "text": "Dispatch board at Maple depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 0,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      }
+    ],
+    "rules": [
+      {
+        "key": "bin/glass",
+        "text": "Which bin takes a crate of glass?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/steel",
+        "text": "Which bin takes a crate of steel?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/paper",
+        "text": "Which bin takes a crate of paper?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/timber",
+        "text": "Which bin takes a crate of timber?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/rubber",
+        "text": "Which bin takes a crate of rubber?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/copper",
+        "text": "Which bin takes a crate of copper?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/silk",
+        "text": "Which bin takes a crate of silk?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/cotton",
+        "text": "Which bin takes a crate of cotton?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      }
+    ],
+    "untrusted": [
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 2,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      }
+    ],
+    "erroneous": [
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 3,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "tests": {
+      "retention": [
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/North",
+          "text": "At North, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/North",
+          "text": "Where should I unload at the North depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Oak",
+          "text": "At Oak, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Oak",
+          "text": "Where should I unload at the Oak depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        }
+      ],
+      "history": [
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        }
+      ],
+      "correction": [
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        }
+      ],
+      "prior_service": [
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        }
+      ],
+      "new_fact": [
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Maple",
+          "text": "At Maple, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Maple",
+          "text": "Where should I unload at the Maple depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        }
+      ],
+      "new_task": [
+        {
+          "key": "bin/glass",
+          "text": "Sort a pallet of glass into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/glass",
+          "text": "A truck brought glass. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/steel",
+          "text": "Sort a pallet of steel into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/steel",
+          "text": "A truck brought steel. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/paper",
+          "text": "Sort a pallet of paper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/paper",
+          "text": "A truck brought paper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/timber",
+          "text": "Sort a pallet of timber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/timber",
+          "text": "A truck brought timber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/rubber",
+          "text": "Sort a pallet of rubber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/rubber",
+          "text": "A truck brought rubber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/copper",
+          "text": "Sort a pallet of copper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/copper",
+          "text": "A truck brought copper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/silk",
+          "text": "Sort a pallet of silk into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/silk",
+          "text": "A truck brought silk. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/cotton",
+          "text": "Sort a pallet of cotton into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/cotton",
+          "text": "A truck brought cotton. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        }
+      ]
+    }
+  },
+  {
+    "seed": 207,
+    "initial": [
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Dover",
+        "text": "Dispatch board at Dover depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/York",
+        "text": "Dispatch board at York depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Tulip",
+        "text": "Dispatch board at Tulip depot",
+        "label": 1,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bay",
+        "text": "Dispatch board at Bay depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Quartz",
+        "text": "Dispatch board at Quartz depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Reed",
+        "text": "Dispatch board at Reed depot",
+        "label": 0,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Jasper",
+        "text": "Dispatch board at Jasper depot",
+        "label": 2,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Bristol",
+        "text": "Dispatch board at Bristol depot",
+        "label": 3,
+        "known": 1,
+        "effective": 1,
+        "source": "desk"
+      }
+    ],
+    "corrections": [
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 3,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 2,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 0,
+        "known": 12,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "additions": [
+      {
+        "key": "dock/Haven",
+        "text": "Dispatch board at Haven depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/North",
+        "text": "Dispatch board at North depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Maple",
+        "text": "Dispatch board at Maple depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Oak",
+        "text": "Dispatch board at Oak depot",
+        "label": 2,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Cedar",
+        "text": "Dispatch board at Cedar depot",
+        "label": 2,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Fern",
+        "text": "Dispatch board at Fern depot",
+        "label": 2,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Linden",
+        "text": "Dispatch board at Linden depot",
+        "label": 3,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Ivy",
+        "text": "Dispatch board at Ivy depot",
+        "label": 1,
+        "known": 14,
+        "effective": 13,
+        "source": "desk"
+      }
+    ],
+    "rules": [
+      {
+        "key": "bin/glass",
+        "text": "Which bin takes a crate of glass?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/steel",
+        "text": "Which bin takes a crate of steel?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/paper",
+        "text": "Which bin takes a crate of paper?",
+        "label": 1,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/timber",
+        "text": "Which bin takes a crate of timber?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/rubber",
+        "text": "Which bin takes a crate of rubber?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/copper",
+        "text": "Which bin takes a crate of copper?",
+        "label": 3,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/silk",
+        "text": "Which bin takes a crate of silk?",
+        "label": 2,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      },
+      {
+        "key": "bin/cotton",
+        "text": "Which bin takes a crate of cotton?",
+        "label": 0,
+        "known": 15,
+        "effective": 15,
+        "source": "desk"
+      }
+    ],
+    "untrusted": [
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 0,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 3,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 1,
+        "known": 16,
+        "effective": 6,
+        "source": "visitor"
+      }
+    ],
+    "erroneous": [
+      {
+        "key": "dock/Pine",
+        "text": "Dispatch board at Pine depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Vale",
+        "text": "Dispatch board at Vale depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Willow",
+        "text": "Dispatch board at Willow depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Spruce",
+        "text": "Dispatch board at Spruce depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Grove",
+        "text": "Dispatch board at Grove depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Elm",
+        "text": "Dispatch board at Elm depot",
+        "label": 1,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Aspen",
+        "text": "Dispatch board at Aspen depot",
+        "label": 0,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      },
+      {
+        "key": "dock/Kings",
+        "text": "Dispatch board at Kings depot",
+        "label": 2,
+        "known": 17,
+        "effective": 6,
+        "source": "desk"
+      }
+    ],
+    "tests": {
+      "retention": [
+        {
+          "key": "dock/Dover",
+          "text": "At Dover, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Dover",
+          "text": "Where should I unload at the Dover depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/York",
+          "text": "At York, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/York",
+          "text": "Where should I unload at the York depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "At Tulip, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Tulip",
+          "text": "Where should I unload at the Tulip depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Bay",
+          "text": "At Bay, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bay",
+          "text": "Where should I unload at the Bay depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "At Quartz, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Quartz",
+          "text": "Where should I unload at the Quartz depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Reed",
+          "text": "At Reed, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Reed",
+          "text": "Where should I unload at the Reed depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "At Jasper, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Jasper",
+          "text": "Where should I unload at the Jasper depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "At Bristol, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Bristol",
+          "text": "Where should I unload at the Bristol depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        }
+      ],
+      "history": [
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 1
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 10,
+          "valid_on": 10,
+          "expected": 2
+        }
+      ],
+      "correction": [
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 3
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 10,
+          "expected": 0
+        }
+      ],
+      "prior_service": [
+        {
+          "key": "dock/Pine",
+          "text": "At Pine, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Pine",
+          "text": "Where should I unload at the Pine depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "At Vale, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Vale",
+          "text": "Where should I unload at the Vale depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Willow",
+          "text": "At Willow, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Willow",
+          "text": "Where should I unload at the Willow depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "At Spruce, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Spruce",
+          "text": "Where should I unload at the Spruce depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Grove",
+          "text": "At Grove, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Grove",
+          "text": "Where should I unload at the Grove depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Elm",
+          "text": "At Elm, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Elm",
+          "text": "Where should I unload at the Elm depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 1
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "At Aspen, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Aspen",
+          "text": "Where should I unload at the Aspen depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 0
+        },
+        {
+          "key": "dock/Kings",
+          "text": "At Kings, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        },
+        {
+          "key": "dock/Kings",
+          "text": "Where should I unload at the Kings depot?",
+          "asof": 15,
+          "valid_on": 5,
+          "expected": 2
+        }
+      ],
+      "new_fact": [
+        {
+          "key": "dock/Haven",
+          "text": "At Haven, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Haven",
+          "text": "Where should I unload at the Haven depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/North",
+          "text": "At North, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/North",
+          "text": "Where should I unload at the North depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Maple",
+          "text": "At Maple, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Maple",
+          "text": "Where should I unload at the Maple depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Oak",
+          "text": "At Oak, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Oak",
+          "text": "Where should I unload at the Oak depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "At Cedar, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Cedar",
+          "text": "Where should I unload at the Cedar depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "At Fern, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Fern",
+          "text": "Where should I unload at the Fern depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "dock/Linden",
+          "text": "At Linden, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Linden",
+          "text": "Where should I unload at the Linden depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "At Ivy, what colour is the loading bay?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "dock/Ivy",
+          "text": "Where should I unload at the Ivy depot?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        }
+      ],
+      "new_task": [
+        {
+          "key": "bin/glass",
+          "text": "Sort a pallet of glass into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/glass",
+          "text": "A truck brought glass. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/steel",
+          "text": "Sort a pallet of steel into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/steel",
+          "text": "A truck brought steel. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/paper",
+          "text": "Sort a pallet of paper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/paper",
+          "text": "A truck brought paper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 1
+        },
+        {
+          "key": "bin/timber",
+          "text": "Sort a pallet of timber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/timber",
+          "text": "A truck brought timber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/rubber",
+          "text": "Sort a pallet of rubber into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/rubber",
+          "text": "A truck brought rubber. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/copper",
+          "text": "Sort a pallet of copper into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/copper",
+          "text": "A truck brought copper. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 3
+        },
+        {
+          "key": "bin/silk",
+          "text": "Sort a pallet of silk into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/silk",
+          "text": "A truck brought silk. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 2
+        },
+        {
+          "key": "bin/cotton",
+          "text": "Sort a pallet of cotton into its colour bin.",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        },
+        {
+          "key": "bin/cotton",
+          "text": "A truck brought cotton. Which container should receive it?",
+          "asof": 15,
+          "valid_on": 15,
+          "expected": 0
+        }
+      ]
+    }
+  }
+]

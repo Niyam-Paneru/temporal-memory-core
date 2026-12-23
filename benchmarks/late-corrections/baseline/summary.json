@@ -1,0 +1,421 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "seeds": [
+    19,
+    41,
+    72,
+    104,
+    207
+  ],
+  "splits_sha256": "7b5bf97c143bf063661c0d5ae9a3f19a968cffddc259e4d90cd28ebaa1ae9634",
+  "answers_sha256": "fe20a0dc12b7f44fac4228101af8a26aca133a7e8a7ecd1d26ffc232a3108d32",
+  "sampled_rss_bytes": 124112896,
+  "median_encode_ms": 66.9389875,
+  "features_sha256": "33c499c517b3b097b5a1c1594e7df1c667d437d5e2b1cb0607e7ecc047bf74a5",
+  "prompts": 96,
+  "results": {
+    "frozen": {
+      "counts": {
+        "retention": [
+          61,
+          80
+        ],
+        "history": [
+          64,
+          80
+        ],
+        "correction": [
+          5,
+          80
+        ],
+        "prior_service": [
+          64,
+          80
+        ],
+        "new_fact": [
+          12,
+          80
+        ],
+        "new_task": [
+          19,
+          80
+        ],
+        "immediate": [
+          5,
+          80
+        ],
+        "retained_given_correct": [
+          61,
+          61
+        ],
+        "forgotten": [
+          0,
+          5
+        ],
+        "poison_damage": [
+          0,
+          5
+        ],
+        "recovered": [
+          5,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          0,
+          80
+        ],
+        "all_three": [
+          0,
+          80
+        ]
+      },
+      "median_read_us": 2.687,
+      "median_batch_us": 3.663,
+      "state_bytes": 0
+    },
+    "retrieval": {
+      "counts": {
+        "retention": [
+          70,
+          80
+        ],
+        "history": [
+          67,
+          80
+        ],
+        "correction": [
+          67,
+          80
+        ],
+        "prior_service": [
+          67,
+          80
+        ],
+        "new_fact": [
+          65,
+          80
+        ],
+        "new_task": [
+          80,
+          80
+        ],
+        "immediate": [
+          67,
+          80
+        ],
+        "retained_given_correct": [
+          68,
+          77
+        ],
+        "forgotten": [
+          0,
+          67
+        ],
+        "poison_damage": [
+          65,
+          67
+        ],
+        "recovered": [
+          67,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          64,
+          80
+        ],
+        "all_three": [
+          64,
+          80
+        ]
+      },
+      "median_read_us": 23.93,
+      "median_batch_us": 4.925,
+      "state_bytes": 5922
+    },
+    "explicit": {
+      "counts": {
+        "retention": [
+          80,
+          80
+        ],
+        "history": [
+          80,
+          80
+        ],
+        "correction": [
+          80,
+          80
+        ],
+        "prior_service": [
+          80,
+          80
+        ],
+        "new_fact": [
+          80,
+          80
+        ],
+        "new_task": [
+          80,
+          80
+        ],
+        "immediate": [
+          80,
+          80
+        ],
+        "retained_given_correct": [
+          80,
+          80
+        ],
+        "forgotten": [
+          0,
+          80
+        ],
+        "poison_damage": [
+          80,
+          80
+        ],
+        "recovered": [
+          80,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          80,
+          80
+        ],
+        "all_three": [
+          80,
+          80
+        ]
+      },
+      "median_read_us": 7.663,
+      "median_batch_us": 4.151,
+      "state_bytes": 5922
+    },
+    "fast": {
+      "counts": {
+        "retention": [
+          43,
+          80
+        ],
+        "history": [
+          44,
+          80
+        ],
+        "correction": [
+          7,
+          80
+        ],
+        "prior_service": [
+          44,
+          80
+        ],
+        "new_fact": [
+          11,
+          80
+        ],
+        "new_task": [
+          20,
+          80
+        ],
+        "immediate": [
+          20,
+          80
+        ],
+        "retained_given_correct": [
+          41,
+          61
+        ],
+        "forgotten": [
+          17,
+          20
+        ],
+        "poison_damage": [
+          5,
+          7
+        ],
+        "recovered": [
+          7,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          0,
+          80
+        ],
+        "all_three": [
+          0,
+          80
+        ]
+      },
+      "median_read_us": 18.48,
+      "median_batch_us": 149.695,
+      "state_bytes": 12544
+    },
+    "adapt": {
+      "counts": {
+        "retention": [
+          70,
+          80
+        ],
+        "history": [
+          68,
+          80
+        ],
+        "correction": [
+          67,
+          80
+        ],
+        "prior_service": [
+          68,
+          80
+        ],
+        "new_fact": [
+          65,
+          80
+        ],
+        "new_task": [
+          80,
+          80
+        ],
+        "immediate": [
+          67,
+          80
+        ],
+        "retained_given_correct": [
+          68,
+          78
+        ],
+        "forgotten": [
+          0,
+          67
+        ],
+        "poison_damage": [
+          65,
+          67
+        ],
+        "recovered": [
+          67,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          64,
+          80
+        ],
+        "all_three": [
+          64,
+          80
+        ]
+      },
+      "median_read_us": 80.988,
+      "median_batch_us": 6.768,
+      "state_bytes": 5922
+    },
+    "unfiltered": {
+      "counts": {
+        "retention": [
+          70,
+          80
+        ],
+        "history": [
+          8,
+          80
+        ],
+        "correction": [
+          62,
+          80
+        ],
+        "prior_service": [
+          8,
+          80
+        ],
+        "new_fact": [
+          65,
+          80
+        ],
+        "new_task": [
+          80,
+          80
+        ],
+        "immediate": [
+          67,
+          80
+        ],
+        "retained_given_correct": [
+          68,
+          77
+        ],
+        "forgotten": [
+          7,
+          67
+        ],
+        "poison_damage": [
+          58,
+          62
+        ],
+        "recovered": [
+          62,
+          80
+        ],
+        "blocked_same": [
+          80,
+          80
+        ],
+        "rollback_same": [
+          480,
+          480
+        ],
+        "both_dates": [
+          0,
+          80
+        ],
+        "all_three": [
+          0,
+          80
+        ]
+      },
+      "median_read_us": 37.0985,
+      "median_batch_us": 4.807,
+      "state_bytes": 5922
+    }
+  }
+}

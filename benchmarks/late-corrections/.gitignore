@@ -1,0 +1,4 @@
+model/
+repeat/
+__pycache__/
+.venv/
