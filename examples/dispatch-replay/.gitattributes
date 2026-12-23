@@ -1,0 +1,4 @@
+*.v5 binary
+*.md text eol=lf
+*.html text eol=lf
+*.template text eol=lf

@@ -1,0 +1,18 @@
+{
+  "name": "dispatch-history",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A synthetic Knolo pack for replaying effective dates and late corrections",
+  "scripts": {
+    "verify": "node audit.mjs",
+    "test": "node test.mjs",
+    "score": "node audit.mjs",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}

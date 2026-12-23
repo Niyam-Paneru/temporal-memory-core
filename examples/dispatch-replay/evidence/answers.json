@@ -1,0 +1,114 @@
+[
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-03",
+    "knownThrough": "2026-01-03",
+    "answer": "Bay A",
+    "notices": "R1"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-05",
+    "knownThrough": "2026-01-05",
+    "answer": "Bay A",
+    "notices": "R1"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-05",
+    "knownThrough": "2026-01-06",
+    "answer": "Bay C",
+    "notices": "R3"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-05",
+    "knownThrough": "2026-01-15",
+    "answer": "Bay C",
+    "notices": "R3"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-10",
+    "knownThrough": "2026-01-04",
+    "answer": "Bay B",
+    "notices": "R2"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-10",
+    "knownThrough": "2026-01-10",
+    "answer": "Bay B",
+    "notices": "R2"
+  },
+  {
+    "depot": "Rivermark",
+    "service": "2026-01-10",
+    "knownThrough": "2026-01-12",
+    "answer": "Bay D",
+    "notices": "R4"
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-02",
+    "knownThrough": "2026-01-02",
+    "answer": "unknown",
+    "notices": ""
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-02",
+    "knownThrough": "2026-01-03",
+    "answer": "Bay A",
+    "notices": "P1"
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-07",
+    "knownThrough": "2026-01-07",
+    "answer": "withdrawn",
+    "notices": "P2"
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-09",
+    "knownThrough": "2026-01-10",
+    "answer": "withdrawn",
+    "notices": "P2"
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-09",
+    "knownThrough": "2026-01-11",
+    "answer": "Bay D",
+    "notices": "P3"
+  },
+  {
+    "depot": "Pinequay",
+    "service": "2026-01-08",
+    "knownThrough": "2026-01-11",
+    "answer": "withdrawn",
+    "notices": "P2"
+  },
+  {
+    "depot": "Eastmere",
+    "service": "2026-01-01",
+    "knownThrough": "2026-01-10",
+    "answer": "unknown",
+    "notices": ""
+  },
+  {
+    "depot": "Eastmere",
+    "service": "2026-01-03",
+    "knownThrough": "2026-01-05",
+    "answer": "conflict",
+    "notices": "E1,E2"
+  },
+  {
+    "depot": "Eastmere",
+    "service": "2026-01-03",
+    "knownThrough": "2026-01-08",
+    "answer": "Bay M",
+    "notices": "E3"
+  }
+]

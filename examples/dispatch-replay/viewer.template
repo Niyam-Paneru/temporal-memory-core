@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Dispatch Replay · January 2026</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152f35;--dark:#0b3035;--paper:#f5f4ee;--mute:#536465;--line:#d8ded8;--green:#0b6959;--gold:#ffca67;--red:#994125}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 Arial,sans-serif}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:transparent}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #2487d5;outline-offset:3px}
+.wrap{width:min(1110px,92%);margin:auto}
+header{background:var(--dark);color:white}
+header .wrap,.top,.flex,.tabs,.logo,.head,.bayline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .wrap{padding:18px 0}
+.logo{font-weight:bold;font-size:18px;letter-spacing:-.5px}
+.logo:before{content:"";width:28px;height:21px;transform:skew(-17deg);background:repeating-linear-gradient(90deg,var(--gold) 0 6px,transparent 6px 10px)}
+.mono,.label,code{font:12px/1.5 'Courier New',monospace}
+.label{text-transform:uppercase;letter-spacing:1.2px;font-weight:bold}
+header .label{color:#c2d5d1}
+.top{padding:32px 0 25px;align-items:end}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-1.3px}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.1;margin-bottom:8px}
+.top p,footer,.muted{color:var(--mute)}
+.stats{text-align:right;flex-shrink:0}
+.stats b{font:28px Georgia,serif;color:var(--green)}
+main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:start}
+aside,article{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+aside h3{margin:17px 16px;color:var(--mute)}
+.item{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:13px 15px;border-top:1px solid #e8ece8}
+.item:hover{background:#f4f8f6}
+.item[aria-pressed=true]{background:#e2f1eb;box-shadow:inset 4px 0 var(--green)}
+.item .mono{color:#49635f;font-weight:bold}
+.item strong{font-size:15px}
+.item small{display:block;color:var(--mute);font-size:12px}
+.item:after{content:"›";margin-left:auto;font-size:20px;color:#64837a}
+.head{padding:19px 24px;border-bottom:1px solid var(--line)}
+h2{font-size:29px;line-height:1.2}
+.head .label{color:var(--green)}
+.nav button{border:1px solid var(--line);border-radius:7px;padding:6px 12px;font-size:17px}
+.nav button:hover{background:var(--paper)}
+.content{padding:22px 24px}
+.tabs{background:#edf0ed;border-radius:9px;padding:4px;gap:4px}
+.tabs button{border-radius:6px;flex:1;padding:10px 5px;color:var(--mute);font-weight:600;font-size:14px}
+.tabs [aria-pressed=true]{background:var(--dark);color:#fff}
+.dispatch{margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.panel{background:#fff;padding:18px}
+.panel .label{color:var(--mute)}
+.value{font:32px/1.25 Georgia,serif;letter-spacing:-.6px;margin:4px 0}
+#expected{color:var(--green)}
+#status{color:var(--green);background:#e1f2eb;font-weight:bold;border-radius:5px;font-size:13px;padding:5px 9px;display:inline-block}
+#status.bad{color:var(--red);background:#ffede3}
+#why{font-size:15px;margin:9px 0 20px;line-height:1.55;max-width:70ch}
+h3{font-size:16px}
+table{width:100%;border-collapse:collapse;margin:10px 0 12px;text-align:left;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--mute);font-weight:normal;border-top:1px solid var(--line)}
+tbody tr.pick{background:#e7f4ef;font-weight:bold;color:var(--green)}
+td:last-child,th:last-child{text-align:right}
+details{margin-top:17px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-size:14px;font-weight:bold}
+details p{margin:9px 0 0;font-size:13px;color:var(--mute)}
+code{overflow-wrap:anywhere;display:block;color:var(--ink)}
+footer{font-size:13px;padding:19px 0 32px;max-width:90ch}
+#choose{display:none}
+@media(max-width:830px){
+ main{display:block}aside,.stats{display:none}
+ #choose{display:block;width:100%;padding:11px;border:1px solid #c5cfca;background:white;border-radius:7px;margin-bottom:12px}
+ .top{padding:22px 0 16px}
+}
+@media(max-width:550px){
+ body{font-size:14px}.wrap{width:93%}.head,.content{padding:15px}.head h2{font-size:24px}
+ header .label{font-size:10px;letter-spacing:0}.logo{font-size:16px}
+ h1{font-size:32px}.top p{font-size:13px}.tabs button{font-size:12px;padding:10px 1px}
+ .dispatch{margin:14px 0}.panel{padding:12px 10px}.value{font-size:26px}.panel .label{font-size:10px;letter-spacing:.6px}
+ .panel .muted{font-size:12px}td,th{padding:8px 4px;font-size:12px}td:last-child,th:last-child{max-width:78px}
+ #why{font-size:14px}.nav button{padding:5px 10px}.flex{gap:6px}
+}
+</style>
+<header><div class="wrap"><div class="logo">Dispatch Replay</div><span class="label">January 2026 · Knolo</span></div></header>
+<div class="wrap">
+<div class="top"><div><h1>Was the dispatcher right?</h1><p>Switch the evidence date to see how a later correction can change the verdict.</p></div>
+<div class="stats"><b id="flips"></b><p>verdicts change in hindsight</p></div></div>
+<main>
+<aside><h3 class="label">Dispatch log</h3><div id="list"></div></aside>
+<div>
+<select id="choose" aria-label="Choose a dispatch"></select>
+<article>
+<div class="head"><div><span id="id" class="label"></span><h2 id="title"></h2></div>
+<div class="nav flex"><button id="prev" aria-label="Previous dispatch">←</button><button id="next" aria-label="Next dispatch">→</button></div></div>
+<div class="content">
+<div class="tabs" role="group" aria-label="Evidence date"><button id="then"></button><button id="later">Final log · Jan 31</button></div>
+<div aria-live="polite">
+<div class="dispatch"><div class="panel"><div class="label">Dispatcher sent</div><div class="value" id="sent"></div><div id="issued" class="muted"></div></div>
+<div class="panel"><div class="label">Evidence supports</div><div class="value" id="expected"></div><div class="muted" id="basis"></div></div></div>
+<span id="status"></span><p id="why"></p>
+</div>
+<div class="flex"><h3>Notice log</h3><span id="cut" class="mono muted"></span></div>
+<table><thead><tr><th>ID</th><th>Effective</th><th>Recorded</th><th>Bay</th><th>Use</th></tr></thead><tbody id="rows"></tbody></table>
+<details id="proof"><summary>Inspect the Knolo receipt</summary>
+<p>Saved CLI verification and citation for this depot. The receipt checks the search against the image. The dispatch rule determines the verdict.</p>
+<div id="receipt"></div></details>
+<details><summary>How is each decision graded?</summary>
+<p>Use notices recorded by the end of the selected day, effective by the service day. Take the latest effective date, then the latest record for that date. Hold the vehicle when a notice withdraws the assignment, equally dated notices conflict or there is no evidence.</p>
+<p>Only the dispatch-day view grades what the dispatcher could justify. The final view shows what a reviewer would conclude using later records. The eight synthetic cases were selected to illustrate both kinds of error.</p></details>
+</div></article></div>
+</main>
+<footer>Offline replay of saved results from three separately built images. Run <strong>npm run verify</strong> in the pack to recheck all nine receipts and reopen the images locally.</footer>
+</div>
+<script>
+const {archive,report}=/*DATA*/;
+const $=id=>document.getElementById(id);
+const set=(id,text)=>$(id).textContent=text;
+let selected=0, later=false;
+const displayDay=date=>'Jan '+Number(date.slice(-2));
+function paint(){
+  const job=report[selected], day=later?31:job.logged;
+  const view=later?job.later:job.then, snap=archive[day];
+  const flipped=job.then.supported!==job.later.supported;
+  $('choose').value=selected;
+  [...$('list').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',i===selected));
+  set('id',job.id+' · '+job.depot);
+  set('title','Service on Jan '+job.service);
+  set('then','At dispatch · Jan '+job.logged);
+  $('then').setAttribute('aria-pressed',!later);
+  $('later').setAttribute('aria-pressed',later);
+  set('sent',job.sent);
+  set('issued','Logged Jan '+job.logged);
+  set('expected',view.action);
+  set('basis',view.value==='conflict'?'Conflicting notices':view.value==='withdrawn'?'Assignment withdrawn':'Notice '+view.notices.join(' + '));
+  $('status').classList.toggle('bad',!view.supported);
+  set('status',later&&flipped?job.verdict+' in hindsight':view.supported?'Supported by this log':'Unsupported by this log');
+  const reason=view.value==='conflict'?'Two notices disagree and neither takes priority.':
+    view.value==='withdrawn'?'The latest applicable notice withdrew the bay assignment.':
+    view.notices.join(' and ')+' assigns '+view.action+' for the service day.';
+  const summary=flipped?(job.then.supported?'The final log would wrongly flag this dispatch.':'The final log would give credit for an unsupported decision.'):
+    job.then.supported?'Both logs support the original decision.':'Neither log supports the original decision.';
+  set('why',reason+' '+summary);
+  set('cut','Through Jan '+day);
+  $('rows').replaceChildren();
+  for(const r of snap.logs[job.depot]){
+    const tr=document.createElement('tr'), pick=view.notices.includes(r.id);
+    if(pick)tr.className='pick';
+    const reason=pick?'Used':Number(r.effective.slice(-2))>job.service?'Future':'Replaced';
+    for(const v of [r.id,displayDay(r.effective),displayDay(r.recorded),r.bay==='-'?'Withdrawn':r.bay,reason]){
+      const td=document.createElement('td');td.textContent=v;tr.append(td);
+    }
+    $('rows').append(tr);
+  }
+  $('receipt').replaceChildren();
+  for(const [label,value] of [['Search',job.depot],['Receipt ID',view.receipt],['Image SHA-256',view.pin],['State root',snap.pin.stateRoot],['Citation bundle',view.bundle]]){
+    const p=document.createElement('p'),code=document.createElement('code');
+    p.textContent=label;code.textContent=value;p.append(code);$('receipt').append(p);
+  }
+}
+function select(i){selected=(i+report.length)%report.length;later=false;paint()}
+set('flips',report.filter(r=>r.then.supported!==r.later.supported).length+' of '+report.length);
+report.forEach((r,i)=>{
+  const b=document.createElement('button'); b.className='item';
+  const id=document.createElement('span'),desc=document.createElement('span'),name=document.createElement('strong'),date=document.createElement('small');
+  id.className='mono';id.textContent=r.id;name.textContent=r.depot;date.textContent='Jan '+r.service+' · '+r.sent;
+  desc.append(name,date);b.append(id,desc);b.onclick=()=>select(i);$('list').append(b);
+  $('choose').add(new Option(r.id+' · '+r.depot+' · Jan '+r.service+' · '+r.sent,i));
+});
+$('choose').onchange=e=>select(Number(e.target.value));
+$('prev').onclick=()=>select(selected-1);
+$('next').onclick=()=>select(selected+1);
+$('then').onclick=()=>{later=false;paint()};
+$('later').onclick=()=>{later=true;paint()};
+paint();
+</script>
+</html>
